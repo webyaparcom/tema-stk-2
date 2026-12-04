@@ -638,7 +638,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "id": "0o1l8u",
@@ -848,7 +849,7 @@
       "name": "Değer Merkez Vurgu — ortada öne çıkan değer, iki yanda liste",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2213,7 +2214,7 @@
       "local": "body",
       "desing": {
         "img": "stk-etkinlik.webp",
-        "bgcolor": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "ikon-liste",
         "name": {
           "tr": "Toprak Kökleri Derneği",
@@ -3278,7 +3279,7 @@
       "name": "Sayfa Bölünmüş — renkli yapışkan başlık paneli + içerik",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
@@ -3525,7 +3526,7 @@
     {
       "name": "İletişim Sekmeli — kanal başına sekme",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kartli",
         "name": {
           "tr": "Resmî bilgiler",
