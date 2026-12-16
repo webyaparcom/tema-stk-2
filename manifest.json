@@ -1,7 +1,7 @@
 {
   "name": "Toprak Kökleri Derneği",
   "short_name": "Toprak Kökle",
-  "description": "Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)",
+  "description": "Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. ( — gerçek bağış alınmaz)",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

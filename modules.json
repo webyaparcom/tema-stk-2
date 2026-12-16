@@ -681,9 +681,9 @@
           "ar": "كل شتلة تتجذّر وعدٌ"
         },
         "description": {
-          "tr": "Toprak Kökleri Derneği; fidan dikimi, dere temizliği ve okullarda çevre eğitimi yürüten kurgusal bir demo derneğidir. Kütük numarası (DEMO) ve şeffaflık bilgileri sitede açıktır; üye ve bağışçı verisi açık rıza olmadan paylaşılmaz.",
-          "en": "Toprak Kokleri Association is a fictional demo association running tree planting, stream clean-ups and environmental education in schools. Its registry number (DEMO) and transparency information are open on the site; member and donor data is never shared without explicit consent.",
-          "ar": "جمعية جذور التربة جمعية تجريبية افتراضية تنفّذ زراعة الأشجار وتنظيف الجداول والتعليم البيئي في المدارس. رقم السجل (DEMO) ومعلومات الشفافية معلنة في الموقع؛ ولا تُشارَك بيانات الأعضاء والمتبرعين دون موافقة صريحة."
+          "tr": "Toprak Kökleri Derneği; fidan dikimi, dere temizliği ve okullarda çevre eğitimi yürüten kurgusal bir demo derneğidir. Kütük numarası ve şeffaflık bilgileri sitede açıktır; üye ve bağışçı verisi açık rıza olmadan paylaşılmaz.",
+          "en": "Toprak Kokleri Association is a fictional demo association running tree planting, stream clean-ups and environmental education in schools. Its registry number and transparency information are open on the site; member and donor data is never shared without explicit consent.",
+          "ar": "جمعية جذور التربة جمعية تجريبية افتراضية تنفّذ زراعة الأشجار وتنظيف الجداول والتعليم البيئي في المدارس. رقم السجل ومعلومات الشفافية معلنة في الموقع؛ ولا تُشارَك بيانات الأعضاء والمتبرعين دون موافقة صريحة."
         },
         "badge": {
           "tr": "Doğa ve toplum için gönüllülük",
@@ -2019,7 +2019,7 @@
         },
         "waMessage": {
           "tr": "Merhaba, demo siteniz üzerinden ulaşıyorum.",
-          "en": "Hello, I am reaching out via your demo site.",
+          "en": "Hello, I am reaching out via your",
           "ar": "مرحبًا، أتواصل معكم عبر موقعكم التجريبي."
         },
         "img": "stk-etkinlik.webp",
@@ -2069,7 +2069,7 @@
           "ar": "ماذا يقول المتطوعون؟"
         },
         "description": {
-          "tr": "Kurgusal demo yorumları; gerçek kişi değildir, açık rıza olmadan yorum yayımlanmaz.",
+          "tr": "; gerçek kişi değildir, açık rıza olmadan yorum yayımlanmaz.",
           "en": "Fictional demo testimonials; not real people — no testimonial is published without explicit consent.",
           "ar": "آراء تجريبية افتراضية؛ ليست لأشخاص حقيقيين، ولا يُنشر رأي دون موافقة صريحة."
         },
@@ -2619,7 +2619,7 @@
         },
         "description": {
           "tr": "İlgi alanınızı ve uygun günü seçin; talebiniz bu demo sitede yalnızca tarayıcınızda oluşturulur. Kişisel veri kaydedilmez.",
-          "en": "Choose an interest and a convenient day; on this demo site your request is created only in your browser. No personal data is stored.",
+          "en": "Choose an interest and a convenient day; on this your request is created only in your browser. No personal data is stored.",
           "ar": "اختر اهتمامك واليوم المناسب؛ يُنشأ طلبك في متصفحك فقط. لا تُحفظ بيانات شخصية."
         },
         "noscript": {
@@ -3668,8 +3668,8 @@
         "logo_maxh": "52px",
         "logo_plate": false,
         "about": {
-          "tr": "Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)",
-          "en": "Toprak Kokleri Association: environment and tree-planting work, volunteering and transparent donation information. (Demo site — no real donations)",
+          "tr": "Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. ( — gerçek bağış alınmaz)",
+          "en": "Toprak Kokleri Association: environment and tree-planting work, volunteering and transparent donation information. ( — no real donations)",
           "ar": "جمعية جذور التربة: أعمال البيئة وزراعة الأشجار والتطوع ومعلومات تبرع شفافة. (موقع تجريبي — لا تُقبل تبرعات حقيقية)"
         },
         "nlShow": true,
